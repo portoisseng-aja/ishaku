@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halo Kamu! ❤️</title>
+    <style>
+        :root {
+            --primary-color: #ff6584;
+            --background-color: #fff5f5;
+            --text-color: #4a4a4a;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--background-color);
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .welcome-container {
+            text-align: center;
+            padding: 30px;
+            max-width: 400px;
+            width: 90%;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        /* Animasi berdenyut untuk ikon hati */
+        .heart-icon {
+            font-size: 60px;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            display: inline-block;
+            animation: pulse 1.5s infinite;
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        p {
+            font-size: 15px;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        /* Tombol Masuk */
+        .enter-btn {
+            display: inline-block;
+            padding: 14px 40px;
+            font-size: 16px;
+            font-weight: bold;
+            color: white;
+            background-color: var(--primary-color);
+            border: none;
+            border-radius: 30px;
+            text-decoration: none;
+            box-shadow: 0 5px 15px rgba(255, 101, 132, 0.4);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .enter-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 101, 132, 0.6);
+            background-color: #ff476c;
+        }
+
+        /* Keyframes Animasi */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.15); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="welcome-container">
+        <div class="heart-icon">🎁</div>
+        <h1>Eh, Ada Paket Buat Kamu...</h1>
+        <p>Aku punya sesuatu yang spesial khusus buat hari ini. Coba diklik dulu tombol di bawah, jangan dibuka kalau lagi rame ya! 🫣</p>
+        
+        <!-- Tombol penghubung ke halaman utama -->
+        <a href="utama.html" class="enter-btn">Buka Sekarang ✨</a>
+    </div>
+
+</body>
+</html>
